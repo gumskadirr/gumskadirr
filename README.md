@@ -1,5 +1,5 @@
 ### Hi, I'm Kadir 👋
-[Mechatronics Engineering / 4.th ] focused on embedded software — STM32, FreeRTOS, C.
+4th-year Mechatronics Engineering student focused on embedded software — STM32, FreeRTOS, C.
 
 - Motor control: voltage-mode FOC for gimbal BLDC (STM32F407, 20 kHz SVPWM)
 - Drivers: non-blocking SPI H-bridge and accelerometer drivers on STM32 HAL
